@@ -12,6 +12,8 @@
 
 > **Status: discussion draft v0.1.0.** PMP is a working name for an independent open-standard initiative, not an adopted standard, product, service or implemented protocol. No vendor endorsement is implied.
 
+**Persistent archive:** [v0.1.0 version DOI](https://doi.org/10.5281/zenodo.25635666) · [All versions DOI](https://doi.org/10.5281/zenodo.25635665). The Zenodo deposit preserves the original GitHub release snapshot.
+
 ## The problem
 
 Your memories and personal context should not disappear when you change AI assistants.

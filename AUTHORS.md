@@ -14,6 +14,8 @@ Subsequent contributors should receive appropriate credit for their contribution
 
 Suggested citation:
 
-Zhang, Vin (2026). *Personal Memory Protocol (PMP): Conceptual and Interoperability Discussion Draft*, v0.1.0. https://github.com/vinzhang-tech/Personal-Memory-Protocol/releases/tag/v0.1.0
+Zhang, Vin (2026). *Personal Memory Protocol (PMP): Conceptual and Interoperability Discussion Draft*, v0.1.0. Zenodo. https://doi.org/10.5281/zenodo.25635666
+
+The [version DOI](https://doi.org/10.5281/zenodo.25635666) identifies the archived v0.1.0 snapshot; the [concept DOI](https://doi.org/10.5281/zenodo.25635665) identifies the project across versions. The corresponding [GitHub release](https://github.com/vinzhang-tech/Personal-Memory-Protocol/releases/tag/v0.1.0) remains available.
 
 See [CITATION.cff](CITATION.cff) for machine-readable citation metadata. The documentation is available under [CC BY 4.0](LICENSE); the scope and attribution guidance are in the [README](README.md#license-and-attribution).

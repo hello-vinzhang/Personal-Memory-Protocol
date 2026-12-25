@@ -8,6 +8,7 @@ authors:
 version: "0.1.0"
 date-released: "2026-12-26"
 license: CC-BY-4.0
+doi: "10.5281/zenodo.25635666"
 repository: "https://github.com/vinzhang-tech/Personal-Memory-Protocol"
 url: "https://github.com/vinzhang-tech/Personal-Memory-Protocol/releases/tag/v0.1.0"
 abstract: "An independent, vendor-neutral discussion draft exploring user-controlled personal memory interoperability across AI models, agents, and tools. Not an adopted standard or an implemented service."
@@ -26,4 +27,5 @@ preferred-citation:
       family-names: Zhang
   year: 2026
   version: "0.1.0"
+  doi: "10.5281/zenodo.25635666"
   url: "https://github.com/vinzhang-tech/Personal-Memory-Protocol/releases/tag/v0.1.0"
