@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "PMP illustrative memory record v0.1",
+  "type": "object",
+  "required": ["id", "schema_version", "type", "summary", "subject_ref", "recorded_at", "observed_at", "status", "provenance", "sensitivity", "revision"],
+  "properties": {
+    "id": {"type": "string", "minLength": 1},
+    "schema_version": {"const": "0.1"},
+    "type": {"enum": ["fact", "preference", "goal", "event", "inference"]},
+    "summary": {"type": "string", "minLength": 1},
+    "subject_ref": {"type": "string", "minLength": 1},
+    "observed_at": {"type": ["string", "null"], "format": "date-time"},
+    "recorded_at": {"type": "string", "format": "date-time"},
+    "valid_until": {"type": ["string", "null"], "format": "date-time"},
+    "status": {"enum": ["active", "resolved", "superseded", "disputed", "retracted", "unknown"]},
+    "provenance": {
+      "type": "object",
+      "required": ["kind", "verification"],
+      "properties": {
+        "kind": {"enum": ["user_statement", "imported_record", "assistant_inference", "direct_observation"]},
+        "verification": {"enum": ["user_confirmed", "unverified", "disputed"]},
+        "source_ref": {"type": "string"}
+      },
+      "additionalProperties": false
+    },
+    "sensitivity": {"enum": ["ordinary", "private", "sensitive"]},
+    "revision": {"type": "integer", "minimum": 1},
+    "supersedes": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "topic_tags": {"type": "array", "items": {"type": "string"}, "uniqueItems": true}
+  },
+  "additionalProperties": false
+}
