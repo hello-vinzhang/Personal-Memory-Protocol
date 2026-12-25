@@ -1,4 +1,6 @@
-# Personal Memory Protocol (PMP): conceptual and interoperability discussion draft v0.1
+# Personal Memory Protocol (PMP): conceptual and interoperability discussion draft v0.1.0
+
+**Project initiator:** [Vin Zhang](https://github.com/vinzhang-tech). **Citation and license:** [AUTHORS.md](AUTHORS.md) · [CITATION.cff](CITATION.cff) · [CC BY 4.0](LICENSE).
 
 **Status:** Informative, non-normative discussion draft. Not an adopted standard, implemented service, transport protocol or production security specification.
 
@@ -106,4 +108,4 @@ Raw transcript synchronization; model training; universal identity resolution; a
 
 [OpenMemory MCP](https://mem0.ai/blog/introducing-openmemory-mcp) is directly relevant prior art for sharing persistent memory across compatible clients. See [RELATED-WORK.md](RELATED-WORK.md) for the evolving survey. These references do not imply partnership or endorsement. A wider prior-art survey is needed before deciding whether a separate specification is justified, committing to its name or choosing a standardization venue.
 
-Open questions: record vocabulary and extensibility; uncertainty encoding; interoperability of permissions; consent when records concern other people; deletion semantics; privacy-preserving retrieval; governance and licensing; conformance test suite; whether to extend an existing standard instead of proposing a separate protocol.
+Open questions: record vocabulary and extensibility; uncertainty encoding; interoperability of permissions; consent when records concern other people; deletion semantics; privacy-preserving retrieval; future standards governance and patent policy; conformance test suite; whether to extend an existing standard instead of proposing a separate protocol.

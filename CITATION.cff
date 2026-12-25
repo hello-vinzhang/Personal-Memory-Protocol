@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you cite or adapt the PMP discussion draft, please cite this initiative and the relevant version."
+title: "Personal Memory Protocol (PMP): Conceptual and Interoperability Discussion Draft"
+authors:
+  - given-names: Vin
+    family-names: Zhang
+    website: "https://github.com/vinzhang-tech"
+version: "0.1.0"
+date-released: "2026-12-26"
+license: CC-BY-4.0
+repository: "https://github.com/vinzhang-tech/Personal-Memory-Protocol"
+url: "https://github.com/vinzhang-tech/Personal-Memory-Protocol/releases/tag/v0.1.0"
+abstract: "An independent, vendor-neutral discussion draft exploring user-controlled personal memory interoperability across AI models, agents, and tools. Not an adopted standard or an implemented service."
+keywords:
+  - personal memory
+  - AI agents
+  - interoperability
+  - data portability
+  - open standards
+  - user control
+preferred-citation:
+  type: report
+  title: "Personal Memory Protocol (PMP): Conceptual and Interoperability Discussion Draft"
+  authors:
+    - given-names: Vin
+      family-names: Zhang
+  year: 2026
+  version: "0.1.0"
+  url: "https://github.com/vinzhang-tech/Personal-Memory-Protocol/releases/tag/v0.1.0"

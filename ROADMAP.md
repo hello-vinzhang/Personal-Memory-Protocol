@@ -9,7 +9,7 @@ PMP is currently an independent discussion initiative. This roadmap is a propose
 - Publish a clear manifesto, scope, motivating scenarios and related-work survey.
 - Welcome critique from users, implementers, privacy researchers and standards participants.
 - Identify overlapping projects and evaluate whether to extend an existing specification.
-- Resolve project governance, licensing and name availability before formal standardization.
+- Publish a versioned discussion draft with attribution and documentation licensing; evaluate future governance, patent policy and name availability before formal standardization.
 
 **Exit criterion:** A documented problem statement, a credible prior-art assessment and agreement on the smallest useful interoperability scope.
 

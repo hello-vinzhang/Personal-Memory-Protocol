@@ -8,9 +8,9 @@
   <strong>多个智能体，一份连续的个人记忆。</strong>
 </p>
 
-[English](README.md) · [公开倡议](MANIFESTO.md) · [协议讨论草案](SPECIFICATION.md) · [使用场景](USE-CASES.md) · [相关工作](RELATED-WORK.md) · [常见问题](FAQ.md) · [发展路线](ROADMAP.md)
+[English](README.md) · [公开倡议](MANIFESTO.md) · [协议讨论草案](SPECIFICATION.md) · [使用场景](USE-CASES.md) · [相关工作](RELATED-WORK.md) · [常见问题](FAQ.md) · [发展路线](ROADMAP.md) · [v0.1.0 版本](https://github.com/vinzhang-tech/Personal-Memory-Protocol/releases/tag/v0.1.0)
 
-> **状态：v0.1 讨论草案。** PMP 是探索开放互操作标准的暂定名称，不是已经获得认可的标准、产品或已实现的服务，也不代表任何厂商已支持。
+> **状态：v0.1.0 讨论草案。** PMP 是探索开放互操作标准的暂定名称，不是已经获得认可的标准、产品或已实现的服务，也不代表任何厂商已支持。
 
 ## 我们试图解决什么？
 
@@ -52,5 +52,13 @@ MCP 可以作为接入个人记忆资源的一种技术途径。OpenMemory、Sol
 我们欢迎 AI 厂商、独立开发者、隐私研究者、标准组织及实际用户共同参与。在 [GitHub Issues](../../issues/new) 分享你的想法，或者阅读 [贡献指南](CONTRIBUTING.md)。
 
 请只使用虚构或完全匿名化的案例，不要公开真实个人信息、医疗记录、凭据或工作机密。
+
+## 作者、引用和许可
+
+**倡议发起人及维护者：[Vin Zhang](https://github.com/vinzhang-tech)。** 参见 [作者记录](AUTHORS.md) 和 [标准引用信息](CITATION.cff)。
+
+除非另有说明，项目中具有相应权利的原始文档、规范文字、图示以及非规范性的示例记录和 Schema 采用 [知识共享署名 4.0 国际许可（CC BY 4.0）](https://creativecommons.org/licenses/by/4.0/)。[完整许可证](LICENSE)。
+
+再使用受许可材料时，请按照许可条款适当署名、链接原仓库及许可，并注明修改。第三方材料遵循其原有条款；此许可不授予商标权、不代表背书，也不主张对底层理念的排他权利。未来生产级软件可另行许可。
 
 **模型可以不断改变，但个人记忆应属于用户自己。**

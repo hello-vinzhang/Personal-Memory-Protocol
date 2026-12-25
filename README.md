@@ -8,9 +8,9 @@
   <strong>Many AI agents. One continuous personal memory.</strong>
 </p>
 
-[中文](README.zh-CN.md) · [Manifesto](MANIFESTO.md) · [Discussion draft](SPECIFICATION.md) · [Use cases](USE-CASES.md) · [Related work](RELATED-WORK.md) · [FAQ](FAQ.md) · [Roadmap](ROADMAP.md)
+[中文](README.zh-CN.md) · [Manifesto](MANIFESTO.md) · [Discussion draft](SPECIFICATION.md) · [Use cases](USE-CASES.md) · [Related work](RELATED-WORK.md) · [FAQ](FAQ.md) · [Roadmap](ROADMAP.md) · [Release v0.1.0](https://github.com/vinzhang-tech/Personal-Memory-Protocol/releases/tag/v0.1.0)
 
-> **Status: discussion draft v0.1.** PMP is a working name for an independent open-standard initiative, not an adopted standard, product, service or implemented protocol. No vendor endorsement is implied.
+> **Status: discussion draft v0.1.0.** PMP is a working name for an independent open-standard initiative, not an adopted standard, product, service or implemented protocol. No vendor endorsement is implied.
 
 ## The problem
 
@@ -68,5 +68,13 @@ The question for this initiative is whether a common memory-specific semantic an
 - We welcome criticism and collaboration from providers, independent developers, researchers and users.
 
 Please use synthetic or fully anonymous examples. Never publish personal records, health information, credentials or confidential workplace data.
+
+## License and attribution
+
+**Initiated and maintained by [Vin Zhang](https://github.com/vinzhang-tech).** See [AUTHORS.md](AUTHORS.md) and the [citation metadata](CITATION.cff).
+
+Unless otherwise indicated, original documentation, specification text, diagrams and non-normative example records/schemas in this repository are licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/), to the extent that the contributors hold rights in those materials. See the full [LICENSE](LICENSE).
+
+When reusing licensed material, attribute the Personal Memory Protocol initiative and the credited contributors, link to the original repository and license, and indicate modifications as required by CC BY 4.0. Third-party references remain subject to their own terms. The license does not grant trademark rights, imply endorsement, or create an exclusive right over the underlying ideas. Any future production software may be separately licensed.
 
 **Models can change. Personal memory should remain under the user's control.**

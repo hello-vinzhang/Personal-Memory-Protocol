@@ -14,4 +14,4 @@ Use synthetic or fully anonymized examples. Never upload personal records, medic
 
 Keep discussions respectful and evidence-driven. There is no claim that PMP is a recognized standard or that any provider has endorsed it.
 
-Governance and licensing are open questions at this initial stage; do not assume that public visibility grants a particular reuse license.
+The current discussion materials are licensed under [CC BY 4.0](LICENSE), within the scope described in the [README](README.md#license-and-attribution). Submit only materials you have the right to share under that license and identify third-party sources or restrictions. Contributors are credited through the [author record](AUTHORS.md) and repository history. Future standards governance, patent policy and any production-software licensing remain open questions.
