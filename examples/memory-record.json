@@ -1,0 +1,19 @@
+{
+  "id": "synthetic-event-001",
+  "schema_version": "0.1",
+  "type": "event",
+  "summary": "The user completed a course previously discussed with an assistant.",
+  "subject_ref": "synthetic-user",
+  "observed_at": "2026-06-15T09:00:00Z",
+  "recorded_at": "2026-06-15T09:10:00Z",
+  "valid_until": null,
+  "status": "resolved",
+  "provenance": {
+    "kind": "user_statement",
+    "verification": "user_confirmed"
+  },
+  "sensitivity": "private",
+  "revision": 1,
+  "supersedes": [],
+  "topic_tags": ["learning"]
+}
