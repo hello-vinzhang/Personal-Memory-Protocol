@@ -8,6 +8,8 @@ Yet personal context is fragmented across platforms. An assistant may know the u
 
 The ability to export chat transcripts is a useful step, but portability of conversations is not the same as interoperability of memory. A transcript does not, by itself, distinguish current facts from outdated ones, user statements from inferences, a resolved event from an ongoing event, or authorized context from information that should remain private.
 
+We propose exploring an open, vendor-neutral foundation for personal memory: a common specification that future AI providers, local memory services, tools and MCP servers could independently implement, while users retain control and choose the service that works for them. We do not propose replacing existing connection protocols, storage engines or memory products. Existing work should be reused or improved wherever possible.
+
 We propose the following principles.
 
 ## 1. User control

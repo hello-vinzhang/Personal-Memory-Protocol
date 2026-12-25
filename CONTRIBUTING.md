@@ -1,6 +1,6 @@
 # Contributing
 
-This initiative is at the discussion stage. We welcome constructive criticism, examples, protocol design proposals, comparisons with existing work, and privacy/security review.
+This initiative is at the discussion stage. Start by reading the [manifesto](MANIFESTO.md), [related work](RELATED-WORK.md), and [discussion draft](SPECIFICATION.md). We are not yet requesting production server implementations. We welcome constructive criticism, examples, protocol design proposals, comparisons with existing work, and privacy/security review.
 
 When opening an issue, consider:
 

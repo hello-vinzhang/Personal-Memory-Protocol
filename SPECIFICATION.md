@@ -1,8 +1,8 @@
-# Personal Memory Protocol (PMP): discussion draft v0.1
+# Personal Memory Protocol (PMP): conceptual and interoperability discussion draft v0.1
 
-**Status:** Informative proposal. Not an adopted standard or security specification.
+**Status:** Informative, non-normative discussion draft. Not an adopted standard, implemented service, transport protocol or production security specification.
 
-This draft describes a possible memory interoperability profile. Terminology and interfaces are provisional. It aims to identify requirements and offer a minimal data representation, not replace existing transport or identity protocols.
+This draft explores a vendor-neutral foundation for personal AI memory interoperability. It is a requirements and semantic discussion, not a mandate to build a new product. Different AI services, agent tools, local stores and MCP servers could choose to implement a future compatible profile. Terminology, data examples and operation names are provisional. Reuse existing standards and implementations wherever appropriate; see [related work](RELATED-WORK.md).
 
 ## 1. Roles and trust boundaries
 
@@ -104,6 +104,6 @@ Raw transcript synchronization; model training; universal identity resolution; a
 - [Solid](https://solidproject.org/about): user-controlled interoperable stores. Evaluate how a memory record could be represented and authorized in a Pod.
 - [JSON Schema](https://json-schema.org/draft/2020-12): machine-readable schema validation.
 
-These references do not imply partnership or endorsement. A wider prior-art survey is needed before committing to a protocol name or standardization venue.
+[OpenMemory MCP](https://mem0.ai/blog/introducing-openmemory-mcp) is directly relevant prior art for sharing persistent memory across compatible clients. See [RELATED-WORK.md](RELATED-WORK.md) for the evolving survey. These references do not imply partnership or endorsement. A wider prior-art survey is needed before deciding whether a separate specification is justified, committing to its name or choosing a standardization venue.
 
 Open questions: record vocabulary and extensibility; uncertainty encoding; interoperability of permissions; consent when records concern other people; deletion semantics; privacy-preserving retrieval; governance and licensing; conformance test suite; whether to extend an existing standard instead of proposing a separate protocol.
